@@ -1,8 +1,7 @@
 # Hi, I'm Ylli Hashani
 
-**Computer Science & Engineering Student | Aspiring Software Engineer | AI & Automation Enthusiast**
+**Computer Science & Engineering Student | Soon to be Software Engineer**
 
-Based in Pristina, Kosovo (UTC+1 / UTC+2)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/ylli-hashani/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yllihashani01@gmail.com)
@@ -18,7 +17,7 @@ My goal is to become a software engineer capable of building reliable, maintaina
 ## What I'm Currently Working On
 
 - **Livic:** A personal desktop application exploring synchronized music and lyrics as a live wallpaper experience. Currently in development using Electron and web technologies.
-- **Software engineering fundamentals:** Strengthening my Java, object-oriented programming, and problem-solving skills through hands-on exercises and projects.
+- **Software engineering fundamentals:** Strengthening my Java, OOP, and problem solving skills through LeetCode, HackerRank, Codewars, and hands on coding.
 - **AI and automation:** Exploring intelligent assistants, API integrations, and automated workflows.
 - **Cybersecurity and networking:** Developing foundational knowledge of system security and networking.
 
@@ -43,13 +42,6 @@ My goal is to become a software engineer capable of building reliable, maintaina
 
 I also have introductory training in C#, experience with MIT App Inventor, and a background in PC hardware and troubleshooting.
 
-## Selected Projects
-
-| Project | Description |
-| --- | --- |
-| **Livic** | Personal desktop application exploring music-driven live wallpapers and synchronized lyrics. In development. |
-| **Donation Management System** | UBT fourth-semester project for managing donations using web technologies. |
-| **YE-Store** | UBT third-semester project focused on developing an e-commerce website. |
 
 ## Education & Training
 
@@ -57,7 +49,7 @@ I also have introductory training in C#, experience with MIT App Inventor, and a
 Bachelor's studies in Computer Science and Engineering (2024–present)
 
 Selected certifications and training:
-
+- **Programming with AI Tools** — A.U.K. Training and Development Institute (2026)
 - **Web Programming** — A.U.K. Training and Development Institute (2024)
 - **C# Introduction** — British College of Sciences (2024)
 - **Java Programming Course** — Faculty of Computer Sciences, AAB College (2024)
@@ -76,6 +68,3 @@ Outside of software development, I'm interested in computer hardware, fitness, g
 
 I'm open to connecting with fellow developers, collaborating on projects, and exploring opportunities to grow as a software engineer.
 
----
-
-*Build with purpose. Automate intelligently. Keep learning.*
