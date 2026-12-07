@@ -40,7 +40,7 @@ My goal is to become a software engineer capable of building reliable, maintaina
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white)
 
-I also have introductory training in C#, experience with MIT App Inventor, and a background in PC hardware and troubleshooting.
+I also have a background in PC hardware and troubleshooting.
 
 
 ## Education & Training
