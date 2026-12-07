@@ -64,7 +64,6 @@ Outside of software development, I'm interested in computer hardware, fitness, g
 
 - **LinkedIn:** [Ylli Hashani](https://www.linkedin.com/in/ylli-hashani/)
 - **Email:** [yllihashani01@gmail.com](mailto:yllihashani01@gmail.com)
-- **GitHub:** [illy-ylli](https://github.com/illy-ylli)
 
 I'm open to connecting with fellow developers, collaborating on projects, and exploring opportunities to grow as a software engineer.
 
